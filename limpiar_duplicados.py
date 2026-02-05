@@ -1,3 +1,4 @@
+# Cambios desde VSCode
 # Versión taller VSCode
 # # -*- coding: utf-8 -*-
 import os
